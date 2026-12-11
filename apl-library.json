@@ -1,0 +1,20 @@
+{
+  "name": "aws_stuff_doer",
+  "package": "aws-stuff-doer",
+  "version": "1.0.0",
+  "title": "مكتبة aws_stuff_doer للغة APL",
+  "description": "مكتبة aws_stuff_doer للغة APL. كلمات عربية للغة APL تلف حزمة aws_stuff_doer.",
+  "entry": "aws_stuff_doer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aws-stuff-doer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aws_stuff_doer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aws_stuff_doer"
+}
